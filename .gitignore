@@ -1,3 +1,7 @@
 *.csv 
 *.pt 
 *.safetensors 
+emaildev/New Compressed (zipped) Folder.zip 
+*.zip
+__pycache__/
+*.pyc
