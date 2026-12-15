@@ -84,3 +84,4 @@ xxhash==4.0.1
 yarl==1.24.5
 fastapi
 uvicorn[standard]
+gunicorn
